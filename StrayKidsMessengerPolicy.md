@@ -1,3 +1,8 @@
+---
+layout: default
+title: Privacy Policy
+permalink: /StrayKidsMessengerPolicy.html
+---
 
 # Privacy Policy for Stray Kids Messenger Simulator
 
