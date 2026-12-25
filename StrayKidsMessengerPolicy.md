@@ -1,5 +1,5 @@
 ---
-layout: none
+layout: privacy
 title: Privacy Policy
 permalink: /StrayKidsMessengerPolicy.html
 ---
